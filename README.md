@@ -13,6 +13,9 @@ This personal website reflects my work at the intersection of engineering IT, cl
 
 ## Featured projects
 
+- [Mid-Atlantic AV Readiness v1.0.0](https://github.com/keiruff/mid-atlantic-av-readiness/releases/tag/v1.0.0) · [Live tracker](https://keiruff.github.io/mid-atlantic-av-readiness/)
+- [CivicSpan Opportunity Navigator](https://keiruff.github.io/civicspan-opportunity-navigator/)
+
 - [ProjectWise Workspace Doctor](https://github.com/keiruff/pw-workspace-doctor)
 - [Cloud Resource Inventory Reporter](https://github.com/keiruff/cloud-resource-inventory-reporter)
 - [Workspace Health Analyzer](https://github.com/keiruff/workspace-health-analyzer) (early development)
